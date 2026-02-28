@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UFABCHESS — Clube de Xadrez da UFABC</title>
+  <meta name="description" content="Clube de Xadrez da UFABC. Torneios semanais, sistema de rating Elo e comunidade ativa.">
+  <link rel="icon" href="assets/images/logoufabchess.ico" type="image/x-icon">
+  <link rel="stylesheet" href="styles/global.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+
+    <!-- ── HERO ── -->
+    <section id="hero">
+      <div class="container">
+        <div class="hero-container">
+          <div class="hero-text">
+            <h1>Bem-vindo à <span>UFABCHESS</span></h1>
+            <p id="p-hero">Clube de xadrez da Universidade Federal do ABC. Torneios semanais, rating Elo e comunidade competitiva.</p>
+            <div class="hero-cta">
+              <a href="pages/torneios.html" class="btn-primary">Ver Torneios</a>
+              <a href="pages/ratings.html" class="btn-secondary">Rating UFABC</a>
+            </div>
+          </div>
+          <div class="hero-right-side">
+            <div class="hero-image">
+              <img src="assets/images/logoufabchess_negativo.png" alt="Logo UFABCHESS">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── DESCRIPTION ── -->
+    <section id="description">
+      <div class="container">
+        <p style="font-size:1.05rem;line-height:1.75;max-width:680px;">
+          A UFABCHESS é formada por alunos e ex-alunos da UFABC. Organizamos torneios presenciais com sistema suíço, mantemos um <strong style="color:var(--text-primary)">sistema de rating Elo</strong> próprio e incentivamos o xadrez dentro e fora do campus.
+        </p>
+        <div style="margin-top:24px;">
+          <a href="pages/sobre.html" class="btn-secondary">Saiba mais sobre nós</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── EVENTS ── -->
+    <section id="events">
+      <div class="container">
+        <p class="section-label">Próximos Eventos</p>
+        <div class="events-card">
+          <div>
+            <div class="event-label">Torneio Interno</div>
+            <h3>Torneio de Rápidas Q1/2026</h3>
+            <p>Todo torneio semanal de quinta-feira, 18h15 — Sistema suíço, ritmo 10+0</p>
+          </div>
+          <a href="pages/entrar.html" class="btn-primary">Criar conta e participar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TOP 6 ── -->
+    <section class="top6">
+      <div class="container">
+        <p class="section-label">Ranking Atual</p>
+        <div id="top6-container" style="color:var(--text-muted);padding:16px 0;font-size:.9rem;">
+          Carregando ranking...
+        </div>
+        <div style="margin-top:20px;">
+          <a href="pages/ratings.html" class="btn-secondary">Ver ranking completo →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PARTICIPATE ── -->
+    <section id="participate">
+      <div class="container">
+        <div class="participate-inner">
+          <h2>Como participar</h2>
+          <p>Quer jogar com a gente? Crie sua conta no site, confirme presença pelo check-in no seu perfil e apareça no horário. Simples assim!</p>
+          <a href="pages/entrar.html" class="btn-primary">Criar minha conta</a>
+          <p style="margin-top:16px;font-size:.85rem;color:var(--text-muted);">
+            Também estamos no WhatsApp para avisos e novidades:
+            <a href="https://chat.whatsapp.com/Iraq1DtSJ1z5ZHna1tvjQi" target="_blank" style="color:var(--green);">Entrar no grupo</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="scripts/shared/layout.js"></script>
+  <script type="module" src="scripts/pages/home.js"></script>
+</body>
+</html>

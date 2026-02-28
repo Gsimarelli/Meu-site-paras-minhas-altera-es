@@ -1,0 +1,45 @@
+/* ── FOOTER ── */
+footer {
+  background: var(--bg-footer);
+  border-top: 1px solid var(--border);
+  padding: 28px 24px;
+  font-family: var(--font-body);
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.footer-info p,
+.footer-signature p {
+  color: var(--text-muted);
+  font-size: .82rem;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-info strong { color: var(--text-secondary); }
+
+.footer-signature a {
+  color: var(--green);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color var(--ease);
+}
+
+.footer-signature a:hover { color: var(--green-light); }
+
+@media (max-width: 600px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}

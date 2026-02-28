@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UFABCHESS — Torneios</title>
+  <meta name="description" content="Torneios de xadrez do Clube UFABC. Resultados, classificações e torneio em andamento.">
+  <link rel="icon" href="../assets/images/logoufabchess.ico" type="image/x-icon">
+  <link rel="stylesheet" href="../styles/global.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <div class="page-hero">
+      <div class="container">
+        <h1>Torneios</h1>
+        <p>Competições semanais com sistema suíço, árbitro oficial e rating atualizado em tempo real.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+
+        <div style="margin-bottom:40px;">
+          <p class="section-label">Em andamento</p>
+          <div id="ongoing-tournament"></div>
+        </div>
+
+        <div>
+          <p class="section-label">Edições anteriores</p>
+          <div id="tournaments-list"></div>
+        </div>
+
+        <div style="margin-top:16px;">
+          <a href="./como-funciona-torneio-semanal.html" class="btn-secondary">↗ Como o torneio funciona</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../scripts/shared/layout.js"></script>
+  <script type="module" src="../scripts/pages/torneios.js"></script>
+</body>
+</html>
